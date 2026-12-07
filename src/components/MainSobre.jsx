@@ -27,8 +27,7 @@ function MainSobre() {
                   {"  "}nome: <span className="green">"Maria Vitória"</span>,<br />
                   {"  "}formacao: <span className="green">"Técnico em Informática para Internet (SENAI)"</span>,<br />
                   {"  "}foco: <span className="green">"Desenvolvimento Full Stack"</span>,<br />
-                  {"  "}estudando: [<span className="green">"Python"</span>, 
-                  <span className="green">"Java"</span>],<br />
+                  {"  "}estudando: [<span className="green">"Python"</span>]<br />
                   {"  "}objetivo: <span className="green">"Primeira oportunidade na área"</span><br />
                   &#125;;
             </code>

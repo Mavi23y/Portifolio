@@ -1,8 +1,8 @@
 import React from 'react';
 import './MainCertificados.css';
-import certificado from '../assets/jsCortada.png';
-// import certificado from '../assets/TiinCortada.png';
-// import certificado from '../assets/RcCortada.png';
+import certificado1 from '../assets/lpUx.jpeg';
+import certificado2 from '../assets/devBk.jpeg';
+import certificado3 from '../assets/devFe.jpeg';
 
 function MainCertificados() {
   return (
@@ -22,7 +22,7 @@ function MainCertificados() {
           rel="noopener noreferrer"
           className="img-certificado"
         >
-          <img src={certificado} alt="Certificado JavaScript" className="imagem-certificado" />
+          <img src={certificado1} alt="Certificado JavaScript" className="imagem-certificado" />
           <div className="overlay">
             <span>Ver Certificado (PDF)</span>
           </div>
@@ -35,7 +35,7 @@ function MainCertificados() {
           rel="noopener noreferrer"
           className="img-certificado"
         >
-          <img src={certificado} alt="Certificado React" className="imagem-certificado" />
+          <img src={certificado2} alt="Certificado React" className="imagem-certificado" />
           <div className="overlay">
             <span>Ver Certificado (PDF)</span>
           </div>
@@ -48,7 +48,7 @@ function MainCertificados() {
           rel="noopener noreferrer"
           className="img-certificado"
         >
-          <img src={certificado} alt="Certificado TIIN" className="imagem-certificado" />
+          <img src={certificado3} alt="Certificado TIIN" className="imagem-certificado" />
           <div className="overlay">
             <span>Ver Certificado (PDF)</span>
           </div>

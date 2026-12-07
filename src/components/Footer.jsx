@@ -5,9 +5,10 @@ import linkedinIcon from '../assets/linkedin.webp';
 import gmailIcon from '../assets/gmail.webp';
 import discordIcon from '../assets/discord.png';
 
+
 export default function Footer() {
   return (
-    <footer className="footer-section">
+    <footer id="footer" className="footer-section">
       <div className="diagonal-clip"></div>
 
       <div className="footer-container">

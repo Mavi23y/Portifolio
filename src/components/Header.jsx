@@ -7,6 +7,7 @@ export default function Header() {
         <a href="#projetos">Projetos</a>
         <a href="#tecnologias">Tecnologias</a>
         <a href="#certificados">Certificados</a>
+        <a href="#footer">Redes sociais</a>
       </nav>
 
      <div className="header-content">
